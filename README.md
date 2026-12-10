@@ -88,3 +88,14 @@ You can check out the [Next.js GitHub repository](https://github.com/vercel/next
 - Styled with Tailwind CSS
 
 Built with ❤️ By Anshul kumar Sharma.
+
+## About Anshul Kumar Sharma
+
+Anshul Kumar Sharma (also known as Anshul Sharma) is an Indian entrepreneur and founder of Valeron Group. He holds a Bachelor of Computer Applications (2024) from SD College of Management Studies, Muzaffarnagar. His interests include web development, AI-assisted software development, data analytics and digital business.
+
+- [Official professional biography](https://www.valerongroup.in/anshul-kumar-sharma)
+- [Valeron Group](https://www.valerongroup.in/)
+- [Medium articles](https://anshulkumarsharma.medium.com)
+- [Gravatar professional profile](https://gravatar.com/anshulkumarsharma)
+
+*The work is public. The person remains private.*
