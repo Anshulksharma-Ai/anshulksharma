@@ -89,6 +89,13 @@ You can check out the [Next.js GitHub repository](https://github.com/vercel/next
 
 Built with ❤️ By Anshul kumar Sharma.
 
+
+## Portfolio implementation
+
+This repository contains the personal portfolio website of Anshul Kumar Sharma. The home page (`src/app/page.tsx`) composes reusable sections for the professional profile, services, projects, AI solutions, tools and contact information. The application uses the Next.js App Router, TypeScript and Tailwind CSS.
+
+For local verification, install dependencies and run `npm run lint` and `npm run build`. The repository documents the website implementation; it does not independently establish client outcomes, awards or completed commercial engagements.
+
 ## About Anshul Kumar Sharma
 
 Anshul Kumar Sharma (also known as Anshul Sharma) is an Indian entrepreneur and founder of Valeron Group. He holds a Bachelor of Computer Applications (2024) from SD College of Management Studies, Muzaffarnagar. His interests include web development, AI-assisted software development, data analytics and digital business.
